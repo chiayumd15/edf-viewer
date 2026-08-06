@@ -2,3 +2,5 @@ streamlit
 mne
 plotly
 numpy
+matplotlib
+reportlab
